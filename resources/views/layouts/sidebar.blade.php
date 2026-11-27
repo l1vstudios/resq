@@ -214,13 +214,6 @@
 	                </li>
                 --}}
 
-                @if($canMenu('rednode-pin-scan'))<li class="{{ request()->routeIs('rednode-pin-scan.*') ? 'mm-active' : '' }}">
-                    <a href="{{ route('rednode-pin-scan.index') }}" class="waves-effect {{ request()->routeIs('rednode-pin-scan.*') ? 'active' : '' }}">
-                        <i class="bx bx-search-alt-2"></i>
-                        <span>RedNode Pin Scan</span>
-                    </a>
-                </li>@endif
-
                 @if($canMenu('rednode-builder'))<li class="{{ request()->routeIs('rednode-builder.*') ? 'mm-active' : '' }}">
                     <a href="{{ route('rednode-builder.index') }}" class="waves-effect {{ request()->routeIs('rednode-builder.*') ? 'active' : '' }}">
                         <i class="bx bx-package"></i>
