@@ -214,12 +214,12 @@
 	                </li>
                 --}}
 
-                @if($canMenu('rednode-builder'))<li class="{{ request()->routeIs('rednode-builder.*') ? 'mm-active' : '' }}">
+                {{-- @if($canMenu('rednode-builder'))<li class="{{ request()->routeIs('rednode-builder.*') ? 'mm-active' : '' }}">
                     <a href="{{ route('rednode-builder.index') }}" class="waves-effect {{ request()->routeIs('rednode-builder.*') ? 'active' : '' }}">
                         <i class="bx bx-package"></i>
                         <span>RedNode Builder</span>
                     </a>
-                </li>@endif
+                </li>@endif --}}
 
                 {{-- Mini Server hidden --}}
                 {{--
