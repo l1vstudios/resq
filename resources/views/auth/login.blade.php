@@ -303,6 +303,8 @@
         }
 
         .main-area {
+            width: 100%;
+            max-width: 350px;
             flex-direction: column;
             justify-content: center;
             gap: 36px;
@@ -336,6 +338,32 @@
             margin-left: 0;
             justify-content: center;
             padding-top: 16px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .login-layout,
+        .spec-canvas {
+            min-height: 100dvh;
+        }
+
+        .spec-canvas {
+            padding: 20px 20px 24px;
+        }
+
+        .main-area {
+            gap: 20px;
+            padding-bottom: clamp(48px, 9vh, 80px);
+        }
+
+        .platform-brand {
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .platform-brand img {
+            height: clamp(150px, 50vw, 180px);
+            object-fit: cover;
         }
     }
 </style>

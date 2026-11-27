@@ -38,8 +38,6 @@
         .public-container { width: min(1060px, calc(100% - 48px)); margin: 0 auto; }
         .public-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 5px; box-shadow: 0 4px 20px rgba(0, 0, 0, .06); }
         .public-footer { width: min(1320px, calc(100% - 120px)); margin: 0 auto; padding: 16px 0 20px; display: flex; justify-content: space-between; gap: 18px; color: #60776b; font-size: 13px; }
-        .public-footer a { color: #176d54; text-decoration: none; }
-        .public-footer a:hover { text-decoration: underline; }
         @media (max-width: 640px) {
             .public-header { padding: 14px 20px; flex-direction: column; align-items: flex-start; gap: 12px; }
             .public-container, .public-footer { width: calc(100% - 40px); }
@@ -70,7 +68,6 @@
 
     <footer class="public-footer">
         <span>&copy; {{ date('Y') }} PT Sentinal ResQ Tech</span>
-        <span><a href="{{ route('about-us') }}">About Us</a> &nbsp;·&nbsp; <a href="{{ route('contact-us') }}">Contact Us</a></span>
     </footer>
 </div>
 @yield('page-script')
