@@ -87,7 +87,7 @@
     </div>
 </div>
 
-<div class="card">
+<div class="card mt-4">
     <div class="card-body">
         <h5 class="mb-3"><i class="bx bx-sitemap me-1 text-info"></i> Alur Data</h5>
         <pre class="bg-light p-3 rounded mb-0" style="font-size: .82rem; overflow-x: auto;"><code>Sensor Modbus
@@ -190,7 +190,7 @@ REDNODE_LOGGER_CODE=KODE-LOGGER</code></pre>
     </div>
 </div>
 
-<div class="card">
+<div class="card mt-4">
     <div class="card-body">
         <h5 class="mb-3"><i class="bx bx-slider-alt me-1 text-primary"></i> Setting Dashboard MQTT Configuration</h5>
         <p class="text-muted">Isi konfigurasi ini di menu <strong>Project Setup</strong> tab <strong>Sensor & Data</strong>, bagian <strong>Tambah / Edit MQTT Configuration</strong>.</p>
@@ -296,7 +296,7 @@ sudo systemctl restart rednode-gateway</code></pre>
     </div>
 </div>
 
-<div class="card">
+<div class="card mt-4">
     <div class="card-body">
         <h5 class="mb-3"><i class="bx bx-check-shield me-1 text-success"></i> Checklist Test</h5>
         <div class="table-responsive">
